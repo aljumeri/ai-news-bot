@@ -77,7 +77,7 @@ def main():
     if news:
         summary = summarize_news(news)
         # Save output to ~/ai_news_summary.txt
-        with open('/Users/sultanalshehri/ai_news_summary.txt', 'w') as f:
+        with open('ai_news_summary.txt', 'w') as f:
             f.write(summary)
         logging.info('Daily AI news summary saved successfully.')
         send_summary(summary)
