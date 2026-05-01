@@ -14,8 +14,8 @@ logging.basicConfig(
 )
 
 # Set your Telegram bot token and chat ID
-TOKEN = os.getenv("TELEGRAM_TOKEN")
-CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
+TOKEN = "".join(os.getenv("TELEGRAM_TOKEN", "").split())
+CHAT_ID = "".join(os.getenv("TELEGRAM_CHAT_ID", "").split())
 bot = telebot.TeleBot(TOKEN)
 
 # Function to fetch AI news from RSS feeds
